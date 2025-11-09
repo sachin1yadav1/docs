@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RKL Footer</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .main-content {
+            flex: 1;
+            background-color: #f8f9fa;
+        }
+        
+        .footer {
+            background: linear-gradient(135deg, #1a0b3d 0%, #2d1b5e 50%, #1a0b3d 100%);
+            color: #ffffff;
+            padding: 40px 0 20px;
+        }
+        
+        .footer-logo {
+            max-width: 200px;
+            height: auto;
+        }
+        
+        .footer-nav {
+            display: flex;
+            gap: 50px;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 30px;
+        }
+        
+        .footer-nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 400;
+            transition: color 0.3s ease;
+        }
+        
+        .footer-nav a:hover {
+            color: #00d4ff;
+        }
+        
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .social-icon {
+            width: 45px;
+            height: 45px;
+            background-color: #ffffff;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #1a0b3d;
+            font-size: 22px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .social-icon:hover {
+            background-color: #00d4ff;
+            color: #ffffff;
+            transform: translateY(-3px);
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            color: #ffffff;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .contact-item:hover {
+            color: #00d4ff;
+        }
+        
+        .contact-item i {
+            font-size: 18px;
+            margin-top: 3px;
+            flex-shrink: 0;
+        }
+        
+        .contact-item span {
+            line-height: 1.6;
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            margin-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 14px;
+        }
+        
+        @media (max-width: 768px) {
+            .footer-nav {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            .contact-info {
+                margin-top: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Main Content (placeholder) -->
+    <div class="main-content">
+        <div class="container py-5">
+            <h1>Main Content Area</h1>
+            <p>Your page content goes here...</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <!-- Logo and Social Icons -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="footer-brand">
+                        <svg class="footer-logo" viewBox="0 0 250 130" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Kabaddi Player Silhouette -->
+                            <g fill="#ffffff">
+                                <path d="M 60 30 Q 55 25 50 30 L 45 50 L 40 70 L 35 85 L 45 90 L 50 75 L 55 85 L 65 80 L 60 65 L 70 50 L 75 35 Q 75 25 70 25 L 60 30 Z"/>
+                                <circle cx="67" cy="20" r="8"/>
+                            </g>
+                            <!-- RKL Text -->
+                            <text x="95" y="75" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#ffffff">RKL</text>
+                            <text x="95" y="95" font-family="Arial, sans-serif" font-size="12" fill="#ffffff">REAL KABADDI LEAGUE</text>
+                        </svg>
+                        
+                        <div class="social-icons">
+                            <a href="#" class="social-icon" aria-label="Facebook">
+                                <i class="bi bi-facebook"></i>
+                            </a>
+                            <a href="#" class="social-icon" aria-label="Instagram">
+                                <i class="bi bi-instagram"></i>
+                            </a>
+                            <a href="#" class="social-icon" aria-label="LinkedIn">
+                                <i class="bi bi-linkedin"></i>
+                            </a>
+                            <a href="#" class="social-icon" aria-label="Twitter">
+                                <i class="bi bi-twitter-x"></i>
+                            </a>
+                            <a href="#" class="social-icon" aria-label="YouTube">
+                                <i class="bi bi-youtube"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Navigation Links -->
+                <div class="col-lg-5 col-md-6 mb-4">
+                    <nav class="footer-nav">
+                        <a href="#home">Home</a>
+                        <a href="#about">About Us</a>
+                        <a href="#privacy">Privacy Policy</a>
+                        <a href="#terms">Terms & Conditions</a>
+                        <a href="#contact">Contact</a>
+                    </nav>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="col-lg-4 col-md-12 mb-4">
+                    <div class="contact-info">
+                        <a href="#" class="contact-item">
+                            <i class="bi bi-geo-alt-fill"></i>
+                            <span>C-70, Siddarth Nagar,<br>Near Airport Terminal,<br>Jawahar Circle, Jaipur (Raj.)</span>
+                        </a>
+                        <a href="tel:+917073087418" class="contact-item">
+                            <i class="bi bi-telephone-fill"></i>
+                            <span>+91 70730 87418</span>
+                        </a>
+                        <a href="tel:+971544727012" class="contact-item">
+                            <i class="bi bi-telephone-fill"></i>
+                            <span>+971 5447 27012</span>
+                        </a>
+                        <a href="mailto:business@realkabaddi.com" class="contact-item">
+                            <i class="bi bi-envelope-fill"></i>
+                            <span>business@realkabaddi.com</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="row">
+                <div class="col-12">
+                    <div class="footer-bottom">
+                        ©2025 Real Kabaddi League. All Rights Reserved.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
